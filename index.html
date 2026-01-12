@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🌦 Weather Forecast</h1>
+
+      <div class="controls">
+        <input type="text" id="cityInput" placeholder="Enter city name" />
+        <button id="searchBtn">Search</button>
+        <button id="locationBtn">📍</button>
+        <button id="unitBtn">°C / °F</button>
+        <button id="themeBtn">🌙</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="error" class="error hidden"></div>
+
+      <section class="current glass">
+        <h2 id="cityName">--</h2>
+        <img id="weatherIcon" src="" alt="" />
+        <p id="temperature">--</p>
+        <p id="condition">--</p>
+
+        <div class="details">
+          <span id="humidity">Humidity: --</span>
+          <span id="wind">Wind: --</span>
+          <span id="sunrise">Sunrise: --</span>
+          <span id="sunset">Sunset: --</span>
+        </div>
+      </section>
+
+      <section class="glass">
+        <h3>Hourly Forecast</h3>
+        <div id="hourly" class="hourly"></div>
+      </section>
+
+      <section class="glass">
+        <h3>7-Day Forecast</h3>
+        <div id="daily" class="daily"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Powered by OpenWeatherMap</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
